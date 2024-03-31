@@ -6,7 +6,7 @@ The frontend of the website. Main interaction point of the platform.
 Service that contains API endpoints for the frontend to communicate with the rest of the website and 
 ## INGESTER
 Handles importing of movies and saving them to video storage
-## Orchestrator
+## ORCHESTRATOR
 Loads video from storage and sends it to the video backend that streams it to the frontend
 ## DATABASE
 Database for users (filmmakers and viewers), video location, profile loader
